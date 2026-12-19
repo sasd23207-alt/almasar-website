@@ -1,26 +1,22 @@
-# موقع فريق المسار — ALMASAR
+# ALMASAR Digital Services — Website
 
-موقع تعريفي ثابت مبني باستخدام HTML وCSS وJavaScript، باللغة العربية واتجاه RTL.
+Bilingual Arabic/English corporate portfolio website for ALMASAR Digital Services.
 
-## الملفات
-- `index.html`: محتوى الموقع وأقسامه.
-- `styles.css`: الهوية البصرية والتصميم المتجاوب.
-- `script.js`: تفاعلات القائمة والسنة.
+## Included
+- Responsive single-page website (HTML/CSS/JavaScript; no build step)
+- Arabic RTL and English LTR language switch
+- Brand identity: deep navy, electric blue, cyan, silver
+- Product portfolio: Masar School Management, Tahawulat, Presentation Design
+- Services, visual identity, and showcase sections
 
-## التشغيل المحلي
-افتح `index.html` في المتصفح.
+## Run locally
+Open `index.html` in any modern browser.
 
-## النشر
-يمكن ربط المستودع بـ Cloudflare Pages ونشر الموقع كملفات ثابتة:
-- Framework preset: None.
-- Build command: اتركه فارغاً (لا توجد خطوة بناء).
-- Build output directory: `.` (جذر المستودع حيث يوجد `index.html`).
-- Production branch: `main`.
+## Deploy on Render
+Create a Static Site connected to this repository:
+- Branch: `main`
+- Build command: leave empty
+- Publish directory: `.`
 
-## عناصر لم تكتمل بعد
-- إضافة ملف العرض التقديمي التفاعلي الأصلي «مستقبل التعليم» إلى مجلد مستقل وربطه بالمعاينة.
-- إضافة بيانات التواصل الرسمية بعد اعتمادها.
-- استبدال الرسوم التوضيحية المؤقتة بلقطات حقيقية للمنتجات عند توفرها.
-- مراجعة النصوص النهائية والروابط واختبار الموقع على أجهزة فعلية.
-
-لا تعتبر هذه العناصر منجزة حتى يتم تنفيذها واختبارها.
+## Content accuracy
+Contact details and public demo links are intentionally not fabricated. Add verified contact channels and approved product screenshots/demo URLs when available.
